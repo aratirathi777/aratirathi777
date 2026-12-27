@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="520" viewBox="0 0 600 520" role="img" aria-label="About Arati Rathi, stack and highlights">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123a6d"/><stop offset="1" stop-color="#0b3b39"/></linearGradient></defs>
+<rect width="600" height="520" rx="24" fill="url(#bg)"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="42" y="62" font-size="30" font-weight="800" fill="#ffffff">About Arati</text>
+<text x="42" y="98" font-size="19" fill="#d7e6f5">8+ years building enterprise web</text>
+<text x="42" y="124" font-size="19" fill="#d7e6f5">applications clients can trust.</text>
+<text x="42" y="168" font-size="17" letter-spacing="3" fill="#9fd8ff">CORE STACK</text>
+<text x="42" y="198" font-size="20" font-weight="700" fill="#ffffff">Java · Spring Boot · Angular</text>
+<text x="42" y="226" font-size="20" font-weight="700" fill="#ffffff">REST APIs · Hibernate / JPA</text>
+<text x="42" y="254" font-size="20" font-weight="700" fill="#ffffff">AWS · Docker · Kubernetes</text>
+<text x="42" y="298" font-size="17" letter-spacing="3" fill="#9fd8ff">HIGHLIGHTS</text>
+<text x="42" y="330" font-size="19" fill="#e8f2ff">▸ Capgemini — insurance claims</text>
+<text x="42" y="362" font-size="19" fill="#e8f2ff">▸ Wayzon — traffic &amp; digital content</text>
+<text x="42" y="394" font-size="19" fill="#e8f2ff">▸ Upwork freelance delivery</text>
+<text x="42" y="426" font-size="19" fill="#e8f2ff">▸ Paytm / PhonePe payment SDKs</text>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" repeatCount="indefinite"/>
+<rect x="42" y="452" width="300" height="42" rx="21" fill="#ffffff" fill-opacity=".14" stroke="#ffffff" stroke-opacity=".35"/>
+<text x="192" y="480" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">📍 Dubai, UAE · Open to work</text></g>
+</g></svg>
