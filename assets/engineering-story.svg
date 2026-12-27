@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Engineering focus and technology toolkit">
+<defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#0f2b46"/><stop offset="1" stop-color="#173f35"/></linearGradient></defs>
+<rect width="1200" height="320" rx="28" fill="url(#b)"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="60" y="70" font-size="34" font-weight="800" fill="#fff">Engineering Focus</text>
+<text x="60" y="112" font-size="23" fill="#d7e6f5">Insurance · Traffic Enforcement · Digital Content · Payments</text>
+</g>
+<g font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#10233b">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="2.60s" repeatCount="indefinite"/><rect x="60" y="145" width="245" height="40" rx="20" fill="#ffffff" fill-opacity=".92"/><text x="182" y="172" text-anchor="middle">Java</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="2.77s" repeatCount="indefinite"/><rect x="335" y="145" width="245" height="40" rx="20" fill="#ffffff" fill-opacity=".92"/><text x="457" y="172" text-anchor="middle">Spring Boot</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="2.94s" repeatCount="indefinite"/><rect x="610" y="145" width="245" height="40" rx="20" fill="#ffffff" fill-opacity=".92"/><text x="732" y="172" text-anchor="middle">Hibernate / JPA</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3.11s" repeatCount="indefinite"/><rect x="885" y="145" width="245" height="40" rx="20" fill="#ffffff" fill-opacity=".92"/><text x="1007" y="172" text-anchor="middle">REST APIs</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="3.28s" repeatCount="indefinite"/><rect x="60" y="197" width="245" height="40" rx="20" fill="#ffffff" fill-opacity=".92"/><text x="182" y="224" text-anchor="middle">Angular</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3.45s" repeatCount="indefinite"/><rect x="335" y="197" width="245" height="40" rx="20" fill="#ffffff" fill-opacity=".92"/><text x="457" y="224" text-anchor="middle">MySQL</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="3.62s" repeatCount="indefinite"/><rect x="610" y="197" width="245" height="40" rx="20" fill="#ffffff" fill-opacity=".92"/><text x="732" y="224" text-anchor="middle">MongoDB</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3.79s" repeatCount="indefinite"/><rect x="885" y="197" width="245" height="40" rx="20" fill="#ffffff" fill-opacity=".92"/><text x="1007" y="224" text-anchor="middle">Oracle</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="3.96s" repeatCount="indefinite"/><rect x="60" y="249" width="245" height="40" rx="20" fill="#ffffff" fill-opacity=".92"/><text x="182" y="276" text-anchor="middle">AWS</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4.13s" repeatCount="indefinite"/><rect x="335" y="249" width="245" height="40" rx="20" fill="#ffffff" fill-opacity=".92"/><text x="457" y="276" text-anchor="middle">Docker</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="4.30s" repeatCount="indefinite"/><rect x="610" y="249" width="245" height="40" rx="20" fill="#ffffff" fill-opacity=".92"/><text x="732" y="276" text-anchor="middle">Kubernetes</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4.47s" repeatCount="indefinite"/><rect x="885" y="249" width="245" height="40" rx="20" fill="#ffffff" fill-opacity=".92"/><text x="1007" y="276" text-anchor="middle">Jenkins CI/CD</text></g>
+</g></svg>

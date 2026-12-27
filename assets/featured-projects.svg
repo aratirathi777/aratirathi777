@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Featured portfolio projects">
+<rect width="1200" height="300" rx="28" fill="#101828"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="60" y="66" font-size="34" font-weight="800" fill="#fff">Featured Portfolio Projects</text>
+<text x="60" y="104" font-size="22" fill="#cbd5e1">Honest status: code in GitHub · tests passing · labelled portfolio work</text>
+</g>
+<g font-family="Segoe UI, Arial, sans-serif">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3s" repeatCount="indefinite"/><rect x="60" y="135" width="340" height="120" rx="20" fill="#123a6d"/><text x="88" y="182" font-size="25" font-weight="800" fill="#fff">Insurance Claims API</text><text x="88" y="216" font-size="20" fill="#dbeafe">Status workflow · validation</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 6;0 0" dur="3.5s" repeatCount="indefinite"/><rect x="430" y="135" width="340" height="120" rx="20" fill="#5b1f3d"/><text x="458" y="182" font-size="25" font-weight="800" fill="#fff">Payment Demo</text><text x="458" y="216" font-size="20" fill="#ffe4e6">Idempotency · safe webhooks</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4s" repeatCount="indefinite"/><rect x="800" y="135" width="340" height="120" rx="20" fill="#0b3b39"/><text x="828" y="182" font-size="25" font-weight="800" fill="#fff">Task Dashboard</text><text x="828" y="216" font-size="20" fill="#ccfbf1">Token auth · Docker · CRUD</text></g>
+</g></svg>
